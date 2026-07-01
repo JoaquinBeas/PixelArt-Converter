@@ -1,0 +1,6 @@
+{
+  "name": "PixelArt Converter",
+  "description": "Herramienta de escritorio de alto rendimiento para convertir imágenes en pixel art con ajustes de pixelación, brillo y contraste, y exportación individual o en formato ZIP.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
